@@ -52,7 +52,8 @@ Máximo 2 reservas activas por usuario - Evitar acaparamiento
 
 No se puede reservar en el pasado - Solo fechas futuras
 
-<img width="452" height="455" alt="image" src="https://github.com/user-attachments/assets/4217b4fd-504d-4e91-a177-e829f54a4866" />
+<img width="549" height="616" alt="image" src="https://github.com/user-attachments/assets/b3b7abac-c358-4af7-9313-76d2ba4e2cee" />
+
 
 
 🛠 Tecnologías Elegidas
